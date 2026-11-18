@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://stlouisparkrestoration.com/sitemap.xml
